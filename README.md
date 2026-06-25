@@ -3,8 +3,6 @@
 
 > **Course:** ICT Risk Assessment  
 > **Option:** 2 — Experimental Comparison of Security Tools  
-> **Environment:** AWS Free Tier (eu-west-3 — Paris)
-
 ---
 
 ## Project Overview
